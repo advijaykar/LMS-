@@ -1,0 +1,148 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(37, 92%, 97%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(217, 86%, 25%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+  
+  /* RT-MSSU Brand Colors */
+  --rtmssu-blue: hsl(217, 86%, 25%);
+  --rtmssu-navy: hsl(224, 76%, 25%);
+  --rtmssu-orange: hsl(22, 87%, 52%);
+  --rtmssu-burgundy: hsl(0, 63%, 31%);
+  --rtmssu-gold: hsl(36, 88%, 52%);
+  --rtmssu-cream: hsl(37, 92%, 97%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-rtmssu-blue {
+    color: var(--rtmssu-blue);
+  }
+  
+  .text-rtmssu-navy {
+    color: var(--rtmssu-navy);
+  }
+  
+  .text-rtmssu-orange {
+    color: var(--rtmssu-orange);
+  }
+  
+  .text-rtmssu-burgundy {
+    color: var(--rtmssu-burgundy);
+  }
+  
+  .text-rtmssu-gold {
+    color: var(--rtmssu-gold);
+  }
+  
+  .text-rtmssu-cream {
+    color: var(--rtmssu-cream);
+  }
+  
+  .bg-rtmssu-blue {
+    background-color: var(--rtmssu-blue);
+  }
+  
+  .bg-rtmssu-navy {
+    background-color: var(--rtmssu-navy);
+  }
+  
+  .bg-rtmssu-orange {
+    background-color: var(--rtmssu-orange);
+  }
+  
+  .bg-rtmssu-burgundy {
+    background-color: var(--rtmssu-burgundy);
+  }
+  
+  .bg-rtmssu-gold {
+    background-color: var(--rtmssu-gold);
+  }
+  
+  .bg-rtmssu-cream {
+    background-color: var(--rtmssu-cream);
+  }
+  
+  .border-rtmssu-orange {
+    border-color: var(--rtmssu-orange);
+  }
+  
+  .hover\:bg-rtmssu-burgundy:hover {
+    background-color: var(--rtmssu-burgundy);
+  }
+  
+  .hover\:bg-rtmssu-navy:hover {
+    background-color: var(--rtmssu-navy);
+  }
+  
+  .hover\:text-rtmssu-orange:hover {
+    color: var(--rtmssu-orange);
+  }
+  
+  .hover\:text-rtmssu-burgundy:hover {
+    color: var(--rtmssu-burgundy);
+  }
+  
+  .hover\:text-rtmssu-navy:hover {
+    color: var(--rtmssu-navy);
+  }
+}
